@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Про сервіс — Таксі Миколаїв</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            taxiBg: '#1A1A1A',
+            taxiYellow: '#F7C600',
+          },
+          fontFamily: {
+            sans: ['system-ui', 'Inter', 'Roboto', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-taxiBg text-white font-sans">
+  <div class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-black/80 border-t border-yellow-500/40 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 py-3">
+      <a href="tel:0984512122"
+         class="flex items-center justify-center gap-2 w-full bg-taxiYellow text-black font-semibold py-3 rounded-xl shadow-lg shadow-yellow-500/40 active:scale-[0.97] transition-transform">
+        <span id="mobile-call-icon" class="inline-flex"></span>
+        <span>Викликати таксі • 098 451 21 22</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="min-h-screen flex flex-col pb-16 md:pb-0">
+    <header class="sticky top-0 z-30 bg-black/70 backdrop-blur border-b border-yellow-500/20">
+      <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-xl bg-taxiYellow flex items-center justify-center shadow-lg shadow-yellow-500/40">
+            <span id="logo-icon" class="inline-flex"></span>
+          </div>
+          <div class="leading-tight">
+            <div class="flex items-baseline gap-1">
+              <span class="text-lg font-extrabold tracking-tight">Таксі</span>
+              <span class="text-lg font-extrabold tracking-tight text-taxiYellow">Миколаїв</span>
+            </div>
+            <p class="text-xs text-gray-400">Надійний сервіс по всьому місту</p>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-5 text-sm text-gray-300">
+          <a href="index.html" class="hover:text-taxiYellow transition">Головна</a>
+          <a href="tariffs.html" class="hover:text-taxiYellow transition">Тарифи</a>
+          <a href="about.html" class="text-taxiYellow font-semibold">Про сервіс</a>
+          <a href="contacts.html" class="hover:text-taxiYellow transition">Контакти</a>
+        </nav>
+
+        <a href="tel:0984512122"
+           class="hidden md:inline-flex items-center gap-2 bg-taxiYellow text-black font-semibold px-4 py-2 rounded-full shadow-md shadow-yellow-500/40 hover:bg-yellow-400 active:scale-[0.97] transition">
+          <span id="header-phone-icon" class="inline-flex"></span>
+          <span>098 451 21 22</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="max-w-5xl mx-auto px-4 py-10 md:py-14 space-y-8">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-extrabold mb-4">Про сервіс “Таксі Миколаїв”</h1>
+          <p class="text-sm sm:text-base text-gray-300 max-w-2xl">
+            Ми — локальна служба таксі, яка знає місто Миколаїв так само добре, як власний дім.
+            Понад 10 років ми допомагаємо містянам вчасно діставатися на роботу, навчання,
+            вокзал, аеропорт та важливі зустрічі.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-4 md:gap-6">
+          <div class="bg-zinc-900/80 border border-white/10 rounded-2xl p-5">
+            <div class="w-10 h-10 rounded-xl bg-yellow-500/15 flex items-center justify-center mb-3">
+              <span id="exp-icon" class="inline-flex"></span>
+            </div>
+            <h2 class="font-semibold text-base sm:text-lg mb-2">Досвід та надійність</h2>
+            <p class="text-xs sm:text-sm text-gray-300">
+              Наші водії мають багаторічний досвід, уважно стежать за дорожньою ситуацією та
+              дотримуються правил дорожнього руху.
+            </p>
+          </div>
+
+          <div class="bg-zinc-900/80 border border-white/10 rounded-2xl p-5">
+            <div class="w-10 h-10 rounded-xl bg-yellow-500/15 flex items-center justify-center mb-3">
+              <span id="safety-icon" class="inline-flex"></span>
+            </div>
+            <h2 class="font-semibold text-base sm:text-lg mb-2">Безпека пасажирів</h2>
+            <p class="text-xs sm:text-sm text-gray-300">
+              Ми стежимо за технічним станом авто, а також слідкуємо за якістю сервісу та
+              ввічливістю водіїв.
+            </p>
+          </div>
+
+          <div class="bg-zinc-900/80 border border-white/10 rounded-2xl p-5">
+            <div class="w-10 h-10 rounded-xl bg-yellow-500/15 flex items-center justify-center mb-3">
+              <span id="city-icon" class="inline-flex"></span>
+            </div>
+            <h2 class="font-semibold text-base sm:text-lg mb-2">Знаємо місто</h2>
+            <p class="text-xs sm:text-sm text-gray-300">
+              Короткі маршрути без зайвих кілометрів, об’їзд заторів та ремонтів — ми добре
+              орієнтуємося в Миколаєві та області.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-black/40 border border-yellow-500/20 rounded-2xl p-5 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+          <div class="w-10 h-10 rounded-xl bg-taxiYellow flex items-center justify-center flex-shrink-0">
+            <span id="support-icon" class="inline-flex"></span>
+          </div>
+          <div class="space-y-2 text-sm text-gray-200">
+            <h2 class="font-semibold text-base sm:text-lg text-taxiYellow">Людяний сервіс</h2>
+            <p>
+              Для нас важливо, щоб кожен дзвінок та кожна поїздка залишали тільки приємні враження.
+              Ми завжди готові допомогти з багажем, підказати найкращий маршрут та підлаштуватися
+              під ваш графік.
+            </p>
+            <a href="tel:0984512122"
+               class="inline-flex items-center gap-2 text-xs sm:text-sm text-black bg-taxiYellow px-4 py-2 rounded-xl font-semibold hover:bg-yellow-400 active:scale-[0.97] transition">
+              <span id="about-call-icon" class="inline-flex"></span>
+              <span>Зателефонувати оператору</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-black/80">
+      <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-400">
+        <div class="flex items-center gap-2">
+          <span>© <span id="year"></span> Таксі Миколаїв.</span>
+          <span class="hidden sm:inline">Усі права захищені.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="tel:0984512122" class="text-taxiYellow underline underline-offset-2">098 451 21 22</a>
+          <span class="hidden sm:inline text-gray-500">•</span>
+          <span class="text-gray-400">Працюємо 24/7</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    window.addEventListener('DOMContentLoaded', () => {
+      const { PhoneCall, Car, Award, Shield, MapPin, Headset } = lucide;
+      document.getElementById('logo-icon').innerHTML = Car.toSvg({ class: 'w-6 h-6 text-black' });
+      document.getElementById('header-phone-icon').innerHTML = PhoneCall.toSvg({ class: 'w-4 h-4' });
+      document.getElementById('mobile-call-icon').innerHTML = PhoneCall.toSvg({ class: 'w-5 h-5' });
+      document.getElementById('exp-icon').innerHTML = Award.toSvg({ class: 'w-5 h-5 text-taxiYellow' });
+      document.getElementById('safety-icon').innerHTML = Shield.toSvg({ class: 'w-5 h-5 text-taxiYellow' });
+      document.getElementById('city-icon').innerHTML = MapPin.toSvg({ class: 'w-5 h-5 text-taxiYellow' });
+      document.getElementById('support-icon').innerHTML = Headset.toSvg({ class: 'w-5 h-5 text-black' });
+      document.getElementById('about-call-icon').innerHTML = PhoneCall.toSvg({ class: 'w-4 h-4' });
+    });
+  </script>
+</body>
+</html>

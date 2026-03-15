@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти — Таксі Миколаїв</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            taxiBg: '#1A1A1A',
+            taxiYellow: '#F7C600',
+          },
+          fontFamily: {
+            sans: ['system-ui', 'Inter', 'Roboto', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-taxiBg text-white font-sans">
+  <div class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-black/80 border-t border-yellow-500/40 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 py-3">
+      <a href="tel:0984512122"
+         class="flex items-center justify-center gap-2 w-full bg-taxiYellow text-black font-semibold py-3 rounded-xl shadow-lg shadow-yellow-500/40 active:scale-[0.97] transition-transform">
+        <span id="mobile-call-icon" class="inline-flex"></span>
+        <span>Викликати таксі • 098 451 21 22</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="min-h-screen flex flex-col pb-16 md:pb-0">
+    <header class="sticky top-0 z-30 bg-black/70 backdrop-blur border-b border-yellow-500/20">
+      <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-xl bg-taxiYellow flex items-center justify-center shadow-lg shadow-yellow-500/40">
+            <span id="logo-icon" class="inline-flex"></span>
+          </div>
+          <div class="leading-tight">
+            <div class="flex items-baseline gap-1">
+              <span class="text-lg font-extrabold tracking-tight">Таксі</span>
+              <span class="text-lg font-extrabold tracking-tight text-taxiYellow">Миколаїв</span>
+            </div>
+            <p class="text-xs text-gray-400">Надійний сервіс по всьому місту</p>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-5 text-sm text-gray-300">
+          <a href="index.html" class="hover:text-taxiYellow transition">Головна</a>
+          <a href="tariffs.html" class="hover:text-taxiYellow transition">Тарифи</a>
+          <a href="about.html" class="hover:text-taxiYellow transition">Про сервіс</a>
+          <a href="contacts.html" class="text-taxiYellow font-semibold">Контакти</a>
+        </nav>
+
+        <a href="tel:0984512122"
+           class="hidden md:inline-flex items-center gap-2 bg-taxiYellow text-black font-semibold px-4 py-2 rounded-full shadow-md shadow-yellow-500/40 hover:bg-yellow-400 active:scale-[0.97] transition">
+          <span id="header-phone-icon" class="inline-flex"></span>
+          <span>098 451 21 22</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="max-w-5xl mx-auto px-4 py-10 md:py-14 space-y-8">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-extrabold mb-4">Контакти</h1>
+          <p class="text-sm sm:text-base text-gray-300 max-w-2xl">
+            Зв’яжіться з нами будь-яким зручним способом. Найшвидший варіант замовлення —
+            просто зателефонувати оператору.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="space-y-4">
+            <div class="bg-zinc-900/80 border border-yellow-500/40 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-taxiYellow flex items-center justify-center">
+                  <span id="phone-icon" class="inline-flex"></span>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-gray-800">Основний номер</p>
+                  <a href="tel:0984512122" class="text-lg font-semibold text-black bg-white/10 px-2 py-0.5 rounded">
+                    098 451 21 22
+                  </a>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm text-gray-300">
+                Дзвінки приймаємо цілодобово. Якщо лінія зайнята, зачекайте кілька секунд — ми обов’язково
+                відповімо.
+              </p>
+            </div>
+
+            <div class="bg-zinc-900/80 border border-white/10 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-gray-300">
+              <div class="flex items-center gap-2">
+                <span id="clock-icon" class="inline-flex"></span>
+                <span class="font-semibold text-taxiYellow">Графік роботи</span>
+              </div>
+              <p>Щоденно, без вихідних: 24/7</p>
+            </div>
+
+            <div class="bg-zinc-900/80 border border-white/10 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-gray-300">
+              <div class="flex items-center gap-2">
+                <span id="area-icon" class="inline-flex"></span>
+                <span class="font-semibold text-taxiYellow">Зони обслуговування</span>
+              </div>
+              <ul class="list-disc list-inside space-y-1">
+                <li>Миколаїв — усі райони міста</li>
+                <li>Передмістя та населені пункти області (за домовленістю)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="bg-black/40 border border-white/10 rounded-2xl p-5 text-xs sm:text-sm text-gray-300 space-y-3">
+              <div class="flex items-center gap-2">
+                <span id="map-icon" class="inline-flex"></span>
+                <span class="font-semibold text-taxiYellow">Орієнтовна зона очікування</span>
+              </div>
+              <p>
+                Наші авто розподілені по місту, тому середній час подачі складає 5–10 хвилин
+                залежно від району та дорожньої ситуації.
+              </p>
+              <p class="text-gray-400">
+                Точний час подачі оператор повідомить під час замовлення.
+              </p>
+            </div>
+
+            <div class="bg-zinc-900/80 border border-yellow-500/20 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-2">
+                <span id="feedback-icon" class="inline-flex"></span>
+                <span class="font-semibold text-taxiYellow">Зворотній зв’язок</span>
+              </div>
+              <p class="text-xs sm:text-sm text-gray-300">
+                Маєте пропозиції чи зауваження щодо роботи сервісу? Розкажіть про це оператору —
+                ми цінуємо кожен відгук і постійно вдосконалюємо якість обслуговування.
+              </p>
+              <p class="text-xs sm:text-sm text-gray-400">
+                Під час дзвінка можете попросити з’єднати вас з черговим менеджером.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-black/80">
+      <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-400">
+        <div class="flex items-center gap-2">
+          <span>© <span id="year"></span> Таксі Миколаїв.</span>
+          <span class="hidden sm:inline">Усі права захищені.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="tel:0984512122" class="text-taxiYellow underline underline-offset-2">098 451 21 22</a>
+          <span class="hidden sm:inline text-gray-500">•</span>
+          <span class="text-gray-400">Працюємо 24/7</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    window.addEventListener('DOMContentLoaded', () => {
+      const { PhoneCall, Car, Clock, MapPin, Globe2, MessageCircle } = lucide;
+      document.getElementById('logo-icon').innerHTML = Car.toSvg({ class: 'w-6 h-6 text-black' });
+      document.getElementById('header-phone-icon').innerHTML = PhoneCall.toSvg({ class: 'w-4 h-4' });
+      document.getElementById('mobile-call-icon').innerHTML = PhoneCall.toSvg({ class: 'w-5 h-5' });
+      document.getElementById('phone-icon').innerHTML = PhoneCall.toSvg({ class: 'w-5 h-5 text-black' });
+      document.getElementById('clock-icon').innerHTML = Clock.toSvg({ class: 'w-4 h-4 text-taxiYellow' });
+      document.getElementById('area-icon').innerHTML = Globe2.toSvg({ class: 'w-4 h-4 text-taxiYellow' });
+      document.getElementById('map-icon').innerHTML = MapPin.toSvg({ class: 'w-4 h-4 text-taxiYellow' });
+      document.getElementById('feedback-icon').innerHTML = MessageCircle.toSvg({ class: 'w-4 h-4 text-taxiYellow' });
+    });
+  </script>
+</body>
+</html>
